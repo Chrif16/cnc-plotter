@@ -1,0 +1,30 @@
+name: "CNC plotter"
+board: "ESP32 DevKit"
+
+stepping:
+  idle_ms: 250            
+axes:
+  x:
+    steps_per_mm: 512     # 4096 half steps per rev 8 mm screw lead
+    max_rate_mm_per_min: 80
+    acceleration_mm_per_sec2: 10
+    max_travel_mm: 100    # change to width
+    motor0:
+      unipolar:           # ULN2003
+        phase0_pin: gpio.25
+        phase1_pin: gpio.26
+        phase2_pin: gpio.27
+        phase3_pin: gpio.33
+        half_step: true
+  y:
+    steps_per_mm: 512
+    max_rate_mm_per_min: 80
+    acceleration_mm_per_sec2: 10
+    max_travel_mm: 100    # change to height
+    motor0:
+      unipolar:
+        phase0_pin: gpio.18
+        phase1_pin: gpio.19
+        phase2_pin: gpio.23
+        phase3_pin: gpio.22
+        half_step: true
