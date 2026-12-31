@@ -5,6 +5,269 @@
 	(uuid "094ae5ef-1393-437f-9188-c1c0a34054c5")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:Conn_01x04_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04_Pin"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_Pin_1_1"
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x05_Pin"
 			(pin_names
 				(offset 1.016)
@@ -2113,7 +2376,7 @@
 		(uuid "2a00e554-2573-4bd6-ac1d-531c3b329d90")
 	)
 	(rectangle
-		(start 44.45 68.58)
+		(start 44.45 69.85)
 		(end 90.17 137.16)
 		(stroke
 			(width 0)
@@ -2126,7 +2389,7 @@
 	)
 	(rectangle
 		(start 44.45 48.26)
-		(end 90.17 67.31)
+		(end 90.17 68.58)
 		(stroke
 			(width 0)
 			(type default)
@@ -2158,7 +2421,17 @@
 		)
 		(uuid "4cfe8017-18d4-478a-a4b3-30c1ba4bdb4e")
 	)
-	(text "battery"
+	(text "vin+"
+		(exclude_from_sim no)
+		(at 66.04 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7a5789d7-ff5b-462a-b207-038a1901f483")
+	)
+	(text "power"
 		(exclude_from_sim no)
 		(at 48.768 50.292 0)
 		(effects
@@ -2170,7 +2443,7 @@
 	)
 	(text "motor drivers"
 		(exclude_from_sim no)
-		(at 53.086 70.358 0)
+		(at 52.07 71.628 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2187,6 +2460,16 @@
 			)
 		)
 		(uuid "b2ac640c-39e1-4e04-a7ac-3325b3864e6e")
+	)
+	(text "vin-"
+		(exclude_from_sim no)
+		(at 78.232 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b7104c64-f3a5-4057-a62e-4f86a4bebe79")
 	)
 	(no_connect
 		(at 181.61 67.31)
@@ -2274,6 +2557,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 54.61) (xy 62.23 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "004e76bc-74bc-40f4-9cbb-598883b9bd80")
+	)
+	(wire
+		(pts
 			(xy 245.11 82.55) (xy 254 82.55)
 		)
 		(stroke
@@ -2291,6 +2584,16 @@
 			(type default)
 		)
 		(uuid "070b3da2-8058-4414-a1aa-c61641be64d0")
+	)
+	(wire
+		(pts
+			(xy 62.23 54.61) (xy 62.23 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "088bb172-0d4b-4156-8336-903cedbe9ad2")
 	)
 	(wire
 		(pts
@@ -2324,6 +2627,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 58.42) (xy 62.23 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "259f5d6f-a289-43d9-bba3-652cb8546eef")
+	)
+	(wire
+		(pts
 			(xy 58.42 97.79) (xy 67.31 97.79)
 		)
 		(stroke
@@ -2344,7 +2657,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 57.15) (xy 66.04 57.15)
+			(xy 68.58 57.15) (xy 73.66 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2424,6 +2737,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 63.5) (xy 64.77 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "449d1f81-4af5-4793-8897-ce68e9e39e3c")
+	)
+	(wire
+		(pts
 			(xy 58.42 77.47) (xy 71.12 77.47)
 		)
 		(stroke
@@ -2454,7 +2777,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 57.15) (xy 81.28 58.42)
+			(xy 88.9 57.15) (xy 88.9 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2544,7 +2867,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 54.61) (xy 60.96 57.15)
+			(xy 68.58 54.61) (xy 68.58 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2554,7 +2877,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 57.15) (xy 81.28 57.15)
+			(xy 83.82 57.15) (xy 88.9 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2601,6 +2924,16 @@
 			(type default)
 		)
 		(uuid "9ec5e8b2-3830-45f0-9932-fd0c52097489")
+	)
+	(wire
+		(pts
+			(xy 55.88 60.96) (xy 88.9 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a33eeda3-14ee-4023-a45e-c25288255402")
 	)
 	(wire
 		(pts
@@ -2711,6 +3044,16 @@
 			(type default)
 		)
 		(uuid "dba9e17e-29ba-4aca-8bde-4525813aa6c3")
+	)
+	(wire
+		(pts
+			(xy 55.88 66.04) (xy 63.5 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbe23b1f-4516-490c-89de-85f366553b5d")
 	)
 	(wire
 		(pts
@@ -3133,6 +3476,91 @@
 		(uuid "fe3fb5a8-3004-4ffa-aa43-84dc26dad094")
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 50.8 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0162fca6-1e19-487a-ad30-c7f612456d63")
+		(property "Reference" "MT3608"
+			(at 51.435 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "boost converter"
+			(at 52.578 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
+			(at 50.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 50.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "2b7c89f5-b9df-460f-8a3f-b59f26afb51a")
+		)
+		(pin "2"
+			(uuid "a0ae61cf-f2db-4f57-8880-c5e7f9b2f48a")
+		)
+		(pin "1"
+			(uuid "7d033fdb-7ca4-4aa3-b6ca-82fa57112cf1")
+		)
+		(pin "4"
+			(uuid "a14f464d-6daf-4e51-b108-a36dcdc09be2")
+		)
+		(instances
+			(project "cnc"
+				(path "/094ae5ef-1393-437f-9188-c1c0a34054c5"
+					(reference "MT3608")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x05_Pin")
 		(at 240.03 77.47 0)
 		(unit 1)
@@ -3470,84 +3898,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 81.28 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "393bdd5e-6d82-4f10-9dff-27452fd7f65a")
-		(property "Reference" "#PWR02"
-			(at 81.28 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 81.28 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 81.28 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 81.28 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6573a25d-0207-44de-9395-cc1124993bb1")
-		)
-		(instances
-			(project "cnc"
-				(path "/094ae5ef-1393-437f-9188-c1c0a34054c5"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 71.12 113.03 0)
 		(unit 1)
 		(body_style 1)
@@ -3619,84 +3969,6 @@
 			(project "cnc"
 				(path "/094ae5ef-1393-437f-9188-c1c0a34054c5"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 60.96 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "55383a71-4375-4cc2-be6f-9460025ef733")
-		(property "Reference" "#PWR01"
-			(at 60.96 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 60.96 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
-			(at 60.96 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 60.96 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c3b93cad-42ba-4c67-a3cb-bdacff60d6b6")
-		)
-		(instances
-			(project "cnc"
-				(path "/094ae5ef-1393-437f-9188-c1c0a34054c5"
-					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -4331,8 +4603,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Battery")
-		(at 71.12 57.15 90)
+		(lib_id "power:GND")
+		(at 63.5 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4340,10 +4612,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "be82d43e-13ac-4ffb-a492-86124749ab3a")
-		(property "Reference" "BT1"
-			(at 70.5485 49.53 90)
+		(uuid "ab540427-aba5-41dd-ad78-f42953044a7b")
+		(property "Reference" "#PWR01"
+			(at 63.5 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4352,8 +4624,8 @@
 				)
 			)
 		)
-		(property "Value" "Battery"
-			(at 70.5485 52.07 90)
+		(property "Value" "GND"
+			(at 68.58 66.294 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4362,8 +4634,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 69.596 57.15 90)
+		(property "Footprint" ""
+			(at 63.5 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4374,7 +4646,161 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.596 57.15 90)
+			(at 63.5 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 63.5 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "225e5a20-313b-47f4-8308-45304ca3e5c9")
+		)
+		(instances
+			(project "cnc"
+				(path "/094ae5ef-1393-437f-9188-c1c0a34054c5"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 64.77 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b27af918-8260-4d44-b667-e9240ff714d7")
+		(property "Reference" "#PWR02"
+			(at 64.77 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 67.818 62.738 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
+			(at 64.77 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 64.77 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09a4e822-b971-4312-bc91-61781ab4a2fe")
+		)
+		(instances
+			(project "cnc"
+				(path "/094ae5ef-1393-437f-9188-c1c0a34054c5"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Battery")
+		(at 78.74 57.15 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "be82d43e-13ac-4ffb-a492-86124749ab3a")
+		(property "Reference" "BT1"
+			(at 78.1685 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Battery"
+			(at 78.1685 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 77.216 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.216 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4385,7 +4811,7 @@
 			)
 		)
 		(property "Description" "Multiple-cell battery"
-			(at 71.12 57.15 0)
+			(at 78.74 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4396,7 +4822,7 @@
 			)
 		)
 		(property "Sim.Device" "V"
-			(at 71.12 57.15 0)
+			(at 78.74 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4407,7 +4833,7 @@
 			)
 		)
 		(property "Sim.Type" "DC"
-			(at 71.12 57.15 0)
+			(at 78.74 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4418,7 +4844,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 71.12 57.15 0)
+			(at 78.74 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

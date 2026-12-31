@@ -290,11 +290,14 @@
   },
   "pcbnew": {
     "last_paths": {
+      "gencad": "",
       "idf": "",
       "netlist": "",
       "plot": "",
+      "pos_files": "",
       "specctra_dsn": "",
       "step": "",
+      "svg": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -429,7 +432,7 @@
         "uuid": "094ae5ef-1393-437f-9188-c1c0a34054c5"
       }
     ],
-    "used_designators": "U1,#PWR1-8,BT1,J1-5",
+    "used_designators": "U1,#PWR1-10,BT1,J1-5",
     "variants": []
   },
   "sheets": [
